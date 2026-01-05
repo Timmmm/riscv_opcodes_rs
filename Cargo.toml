@@ -2,5 +2,9 @@
 name = "riscv_opcodes"
 version = "0.1.0"
 edition = "2024"
+description = "Rust code from riscv-opcodes."
+license = "BSD-3-Clause"
+homepage = "https://github.com/timmmm/riscv_opcodes_rs"
+repository = "https://github.com/timmmm/riscv_opcodes_rs"
 
 [dependencies]
